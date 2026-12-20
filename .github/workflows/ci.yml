@@ -34,7 +34,7 @@ jobs:
       - run: npm install --no-audit --no-fund
       - run: npx playwright install --with-deps chromium webkit
       - run: npx playwright test
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: playwright-report
@@ -57,7 +57,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Generate project with Apple's converter
         run: xcrun safari-web-extension-converter extension --project-location "$RUNNER_TEMP/generated" --app-name "Lei Euro" --bundle-identifier io.github.kevin-vasilescu.leieuro --macos-only --no-open --no-prompt
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: generated-xcode-project
           path: ${{ runner.temp }}/generated
