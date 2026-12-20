@@ -1,0 +1,127 @@
+{
+  "extName": {
+    "message": "Lei Euro"
+  },
+  "extDescription": {
+    "message": "Converts prices on web pages between euro and Romanian lei with exact arithmetic and official reference rates."
+  },
+  "enabled": {
+    "message": "Enabled"
+  },
+  "thisSite": {
+    "message": "This website"
+  },
+  "direction": {
+    "message": "Direction"
+  },
+  "dirBoth": {
+    "message": "Both ways"
+  },
+  "dirRonEur": {
+    "message": "RON to EUR"
+  },
+  "dirEurRon": {
+    "message": "EUR to RON"
+  },
+  "mode": {
+    "message": "Display"
+  },
+  "modeAppend": {
+    "message": "Add conversion"
+  },
+  "modeReplace": {
+    "message": "Replace price"
+  },
+  "rateLine": {
+    "message": "1 EUR = $RATE$ RON ($SOURCE$, $DATE$)",
+    "placeholders": {
+      "rate": {
+        "content": "$1"
+      },
+      "source": {
+        "content": "$2"
+      },
+      "date": {
+        "content": "$3"
+      }
+    }
+  },
+  "stale": {
+    "message": "stale"
+  },
+  "refresh": {
+    "message": "Refresh rate"
+  },
+  "converter": {
+    "message": "Converter"
+  },
+  "amount": {
+    "message": "Amount"
+  },
+  "swap": {
+    "message": "Swap currencies"
+  },
+  "result": {
+    "message": "Result"
+  },
+  "openOptions": {
+    "message": "Options"
+  },
+  "disclaimer": {
+    "message": "Approximate conversions at public reference rates. Your bank or card rate will differ. Page text is processed locally and never sent anywhere."
+  },
+  "optionsTitle": {
+    "message": "Lei Euro options"
+  },
+  "numberStyle": {
+    "message": "Number style"
+  },
+  "styleRo": {
+    "message": "Romanian (1.234,56 lei)"
+  },
+  "styleEn": {
+    "message": "English (RON 1,234.56)"
+  },
+  "rateSource": {
+    "message": "Rate source"
+  },
+  "customRate": {
+    "message": "Custom rate (RON per 1 EUR)"
+  },
+  "disabledHosts": {
+    "message": "Disabled websites"
+  },
+  "addHost": {
+    "message": "Add website"
+  },
+  "hostPlaceholder": {
+    "message": "example.com"
+  },
+  "add": {
+    "message": "Add"
+  },
+  "remove": {
+    "message": "Remove"
+  },
+  "reset": {
+    "message": "Reset to defaults"
+  },
+  "about": {
+    "message": "About and privacy"
+  },
+  "aboutText": {
+    "message": "Conversions use public reference exchange rates and are approximations. Do not rely on them for contracts, invoices or tax. The extension reads page text locally and never sends page content, URLs or browsing history anywhere. Its only network requests fetch the public ECB or BNR rate files."
+  },
+  "invalidRate": {
+    "message": "Enter a rate between 0.01 and 100 with up to 6 decimals, using a dot."
+  },
+  "invalidHost": {
+    "message": "Enter a host name such as example.com."
+  },
+  "saved": {
+    "message": "Saved"
+  },
+  "bundled": {
+    "message": "bundled snapshot"
+  }
+}

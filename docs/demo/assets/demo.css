@@ -1,0 +1,9 @@
+body { font: 16px system-ui, sans-serif; margin: 0; color: #111; background: #fff; }
+main { max-width: 720px; margin: 0 auto; padding: 16px; }
+.panel { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); margin: 12px 0; }
+label { display: block; }
+select, input { width: 100%; box-sizing: border-box; padding: 6px; }
+.lei-euro-price { text-decoration: underline dotted; text-underline-offset: 2px; }
+.note { border-left: 4px solid #1a56c4; padding: 4px 12px; }
+:focus-visible { outline: 2px solid #1a56c4; outline-offset: 2px; }
+@media (prefers-color-scheme: dark) { body { background: #1c1c1e; color: #f2f2f7; } }

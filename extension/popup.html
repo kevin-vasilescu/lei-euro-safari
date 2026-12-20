@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lei Euro</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<main>
+  <h1>Lei Euro</h1>
+  <label class="row"><input type="checkbox" id="enabled"> <span data-i18n="enabled"></span></label>
+  <label class="row"><input type="checkbox" id="site"> <span data-i18n="thisSite"></span></label>
+  <label class="field"><span data-i18n="direction"></span>
+    <select id="direction"><option value="both" data-i18n="dirBoth"></option><option value="ron-to-eur" data-i18n="dirRonEur"></option><option value="eur-to-ron" data-i18n="dirEurRon"></option></select>
+  </label>
+  <label class="field"><span data-i18n="mode"></span>
+    <select id="mode"><option value="append" data-i18n="modeAppend"></option><option value="replace" data-i18n="modeReplace"></option></select>
+  </label>
+  <p id="rate" aria-live="polite"></p>
+  <button type="button" id="refresh" data-i18n="refresh"></button>
+  <section aria-labelledby="conv-h">
+    <h2 id="conv-h" data-i18n="converter"></h2>
+    <label class="field"><span data-i18n="amount"></span> <input id="amount" inputmode="decimal" value="100"></label>
+    <div class="row"><strong id="from">RON</strong> <button type="button" id="swap" data-i18n-label="swap">&#8646;</button></div>
+    <p id="result" role="status" aria-live="polite"></p>
+  </section>
+  <p><a href="options.html" id="options" target="_blank" data-i18n="openOptions"></a></p>
+  <p class="small" data-i18n="disclaimer"></p>
+</main>
+<script src="core.js"></script>
+<script src="i18n.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "name": "lei-euro-safari",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "A Safari extension that converts prices between euro and Romanian lei.",
+  "scripts": {
+    "test": "node --test tests/unit",
+    "e2e": "playwright test",
+    "lint": "node tools/lint.mjs",
+    "icons": "node tools/make_icons.mjs",
+    "snapshot": "node tools/update_snapshot.mjs",
+    "docs": "node tools/gen_vector_docs.mjs",
+    "demo": "node tools/build_demo.mjs",
+    "manifest": "node tools/check_manifest.mjs",
+    "cross-check": "python3 tools/cross_check.py"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.51.0"
+  }
+}

@@ -1,0 +1,72 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node: [20, 22]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - run: npm install --no-audit --no-fund
+      - run: node tools/lint.mjs
+      - run: node --test tests/unit
+      - run: node tools/check_manifest.mjs
+      - run: python3 tools/cross_check.py
+
+  e2e:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium webkit
+      - run: npx playwright test
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: playwright-report
+          path: playwright-report
+
+  fresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/gen_vector_docs.mjs
+      - run: node tools/build_demo.mjs
+      - run: git diff --exit-code
+
+  xcode:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate project with Apple's converter
+        run: xcrun safari-web-extension-converter extension --project-location "$RUNNER_TEMP/generated" --app-name "Lei Euro" --bundle-identifier io.github.kevin-vasilescu.leieuro --macos-only --no-open --no-prompt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: generated-xcode-project
+          path: ${{ runner.temp }}/generated
+      - name: Build committed project if present
+        run: |
+          if [ -d macos ] && ls macos/*/*.xcodeproj >/dev/null 2>&1; then
+            PROJ=$(ls -d macos/*/*.xcodeproj | head -n 1)
+            xcodebuild -list -project "$PROJ"
+            xcodebuild -project "$PROJ" -scheme "Lei Euro" -destination 'platform=macOS' CODE_SIGNING_ALLOWED=NO build
+          else
+            echo "no committed Xcode project"
+          fi

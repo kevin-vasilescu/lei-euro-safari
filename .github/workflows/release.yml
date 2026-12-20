@@ -1,0 +1,28 @@
+name: release
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Zip the extension
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+          (cd extension && zip -r "../lei-euro-extension-${VERSION}.zip" . -x '.*')
+      - name: Build unsigned macOS app for inspection
+        run: |
+          if ls macos/*/*.xcodeproj >/dev/null 2>&1; then
+            PROJ=$(ls -d macos/*/*.xcodeproj | head -n 1)
+            xcodebuild -project "$PROJ" -scheme "Lei Euro" -destination 'platform=macOS' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build
+            ditto -c -k --keepParent "build/Build/Products/Debug/Lei Euro.app" "lei-euro-app-unsigned.zip"
+          fi
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "$GITHUB_REF_NAME" lei-euro-*.zip --clobber || gh release create "$GITHUB_REF_NAME" lei-euro-*.zip --title "$GITHUB_REF_NAME" --notes "Unsigned build for inspection. Safari requires signing or Allow Unsigned Extensions."

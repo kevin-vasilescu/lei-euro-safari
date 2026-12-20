@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Lei Euro (lei-euro-safari)"
+version: 0.1.0
+date-released: 2026-12-21
+license: MIT
+authors:
+  - family-names: Vasilescu
+    given-names: Kevin-Ayan-Andrei
+repository-code: "https://github.com/kevin-vasilescu/lei-euro-safari"

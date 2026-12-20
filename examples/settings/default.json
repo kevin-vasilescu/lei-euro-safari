@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "direction": "both",
+  "mode": "append",
+  "numberStyle": "ro",
+  "rateSource": "ecb",
+  "customRate": "",
+  "disabledHosts": []
+}

@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "direction": "ron-to-eur",
+  "mode": "append",
+  "numberStyle": "ro",
+  "rateSource": "bnr",
+  "customRate": "",
+  "disabledHosts": []
+}

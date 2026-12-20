@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lei Euro</title>
+<link rel="stylesheet" href="options.css">
+</head>
+<body>
+<main>
+  <h1 data-i18n="optionsTitle"></h1>
+  <label class="row"><input type="checkbox" id="enabled"> <span data-i18n="enabled"></span></label>
+  <label class="field"><span data-i18n="direction"></span>
+    <select id="direction"><option value="both" data-i18n="dirBoth"></option><option value="ron-to-eur" data-i18n="dirRonEur"></option><option value="eur-to-ron" data-i18n="dirEurRon"></option></select></label>
+  <label class="field"><span data-i18n="mode"></span>
+    <select id="mode"><option value="append" data-i18n="modeAppend"></option><option value="replace" data-i18n="modeReplace"></option></select></label>
+  <label class="field"><span data-i18n="numberStyle"></span>
+    <select id="numberStyle"><option value="ro" data-i18n="styleRo"></option><option value="en" data-i18n="styleEn"></option></select></label>
+  <label class="field"><span data-i18n="rateSource"></span>
+    <select id="rateSource"><option value="ecb">ECB</option><option value="bnr">BNR</option><option value="custom">Custom</option></select></label>
+  <label class="field"><span data-i18n="customRate"></span> <input id="customRate" inputmode="decimal"></label>
+  <p id="rateError" role="alert"></p>
+  <section aria-labelledby="hosts-h">
+    <h2 id="hosts-h" data-i18n="disabledHosts"></h2>
+    <ul id="hostList"></ul>
+    <label class="field"><span data-i18n="addHost"></span> <input id="hostInput" data-i18n-placeholder="hostPlaceholder"></label>
+    <button type="button" id="addHost" data-i18n="add"></button>
+    <p id="hostError" role="alert"></p>
+  </section>
+  <p><button type="button" id="reset" data-i18n="reset"></button></p>
+  <section aria-labelledby="about-h">
+    <h2 id="about-h" data-i18n="about"></h2>
+    <p data-i18n="aboutText"></p>
+  </section>
+</main>
+<script src="core.js"></script>
+<script src="i18n.js"></script>
+<script src="options.js"></script>
+</body>
+</html>

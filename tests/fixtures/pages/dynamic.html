@@ -1,0 +1,6 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Dynamic</title></head>
+<body>
+<p id="first">Start 1 EUR</p>
+<script>setTimeout(function () { var p = document.createElement("p"); p.id = "late"; p.textContent = "15 EUR"; document.body.appendChild(p); }, 300);</script>
+</body></html>

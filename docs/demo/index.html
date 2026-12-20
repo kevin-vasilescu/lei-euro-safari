@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lei Euro demo</title>
+<link rel="stylesheet" href="assets/demo.css">
+</head>
+<body>
+<main>
+  <h1>Lei Euro demo</h1>
+  <p class="note">This page runs the same core.js and dom.js as the Safari extension. It is a demo of the same code, not the extension. Conversions are approximations at a reference rate; your bank or card rate will differ.</p>
+  <div class="panel">
+    <label>Direction
+      <select id="direction"><option value="both">Both ways</option><option value="ron-to-eur">RON to EUR</option><option value="eur-to-ron">EUR to RON</option></select></label>
+    <label>Display
+      <select id="mode"><option value="append">Add conversion</option><option value="replace">Replace price</option></select></label>
+    <label>Number style
+      <select id="numberStyle"><option value="ro">Romanian</option><option value="en">English</option></select></label>
+    <label>Rate (RON per 1 EUR)
+      <input id="rate" inputmode="decimal"></label>
+    <label><input type="checkbox" id="on" checked> Conversion on</label>
+  </div>
+  <p id="rateNote"></p>
+  <p id="rateError" role="alert"></p>
+  <section id="content">
+    <h2>Shop</h2>
+    <p id="a">Pre&#539;: 99,99 lei</p>
+    <p id="b">Total 1.234,56 EUR</p>
+    <p id="c">10-20 &euro;</p>
+    <p id="d">Shipping: 15 RON, discount -5 lei</p>
+    <p id="e">English style: &euro;12.50 and EUR 1,234.56</p>
+    <p id="f">Not converted: 100 de lei, 0,999 lei, 2025-03-10 EUR</p>
+    <textarea aria-label="Not converted" rows="2">12 EUR in a textarea</textarea>
+  </section>
+</main>
+<script src="assets/core.js"></script>
+<script src="assets/dom.js"></script>
+<script src="assets/demo-data.js"></script>
+<script src="assets/demo.js"></script>
+</body>
+</html>

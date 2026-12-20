@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "direction": "both",
+  "mode": "replace",
+  "numberStyle": "en",
+  "rateSource": "custom",
+  "customRate": "5",
+  "disabledHosts": [
+    "example.com"
+  ]
+}

@@ -1,0 +1,1 @@
+{"list":["example.com"],"cases":[["example.com",true],["shop.example.com",true],["notexample.com",false],["EXAMPLE.com",true]],"emptyList":["example.com","a.b"]}

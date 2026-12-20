@@ -1,0 +1,127 @@
+{
+  "extName": {
+    "message": "Lei Euro"
+  },
+  "extDescription": {
+    "message": "Convertește prețurile de pe paginile web între euro și lei, cu calcul exact și cursuri oficiale de referință."
+  },
+  "enabled": {
+    "message": "Activat"
+  },
+  "thisSite": {
+    "message": "Acest site"
+  },
+  "direction": {
+    "message": "Direcție"
+  },
+  "dirBoth": {
+    "message": "În ambele sensuri"
+  },
+  "dirRonEur": {
+    "message": "RON în EUR"
+  },
+  "dirEurRon": {
+    "message": "EUR în RON"
+  },
+  "mode": {
+    "message": "Afișare"
+  },
+  "modeAppend": {
+    "message": "Adaugă conversia"
+  },
+  "modeReplace": {
+    "message": "Înlocuiește prețul"
+  },
+  "rateLine": {
+    "message": "1 EUR = $RATE$ RON ($SOURCE$, $DATE$)",
+    "placeholders": {
+      "rate": {
+        "content": "$1"
+      },
+      "source": {
+        "content": "$2"
+      },
+      "date": {
+        "content": "$3"
+      }
+    }
+  },
+  "stale": {
+    "message": "învechit"
+  },
+  "refresh": {
+    "message": "Actualizează cursul"
+  },
+  "converter": {
+    "message": "Convertor"
+  },
+  "amount": {
+    "message": "Sumă"
+  },
+  "swap": {
+    "message": "Inversează monedele"
+  },
+  "result": {
+    "message": "Rezultat"
+  },
+  "openOptions": {
+    "message": "Opțiuni"
+  },
+  "disclaimer": {
+    "message": "Conversii aproximative la cursuri publice de referință. Cursul băncii sau al cardului va diferi. Textul paginii este procesat local și nu este trimis nicăieri."
+  },
+  "optionsTitle": {
+    "message": "Opțiuni Lei Euro"
+  },
+  "numberStyle": {
+    "message": "Stil numere"
+  },
+  "styleRo": {
+    "message": "Românesc (1.234,56 lei)"
+  },
+  "styleEn": {
+    "message": "Englezesc (RON 1,234.56)"
+  },
+  "rateSource": {
+    "message": "Sursa cursului"
+  },
+  "customRate": {
+    "message": "Curs personalizat (RON pentru 1 EUR)"
+  },
+  "disabledHosts": {
+    "message": "Site-uri dezactivate"
+  },
+  "addHost": {
+    "message": "Adaugă site"
+  },
+  "hostPlaceholder": {
+    "message": "exemplu.ro"
+  },
+  "add": {
+    "message": "Adaugă"
+  },
+  "remove": {
+    "message": "Elimină"
+  },
+  "reset": {
+    "message": "Revino la implicit"
+  },
+  "about": {
+    "message": "Despre și confidențialitate"
+  },
+  "aboutText": {
+    "message": "Conversiile folosesc cursuri de referință publice și sunt aproximative. Nu vă bazați pe ele pentru contracte, facturi sau taxe. Extensia citește textul paginii local și nu trimite nicăieri conținutul, adresele sau istoricul de navigare. Singurele cereri de rețea descarcă fișierele publice de curs BCE sau BNR."
+  },
+  "invalidRate": {
+    "message": "Introduceți un curs între 0,01 și 100 cu cel mult 6 zecimale, folosind punct."
+  },
+  "invalidHost": {
+    "message": "Introduceți un nume de site, de exemplu exemplu.ro."
+  },
+  "saved": {
+    "message": "Salvat"
+  },
+  "bundled": {
+    "message": "instantaneu inclus"
+  }
+}

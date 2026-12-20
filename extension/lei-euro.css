@@ -1,0 +1,7 @@
+.lei-euro-price {
+  text-decoration: underline dotted;
+  text-underline-offset: 2px;
+}
+.lei-euro-conv {
+  color: inherit;
+}
